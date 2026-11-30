@@ -11,7 +11,7 @@
     <properties>
         <kotlin.version>2.4.21</kotlin.version>
         <kotlin.coroutines.version>1.11.0</kotlin.coroutines.version>
-        <ktor.version>3.6.1</ktor.version>
+        <ktor.version>3.6.2</ktor.version>
         <jvm.version>21</jvm.version>
         <kotlin.compiler.jvmTarget>${jvm.version}</kotlin.compiler.jvmTarget>
         <kotlin.compiler.languageVersion>2.0</kotlin.compiler.languageVersion>
@@ -180,7 +180,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.7.14</version>
+            <version>42.7.15</version>
         </dependency>
         <dependency>
             <groupId>org.flywaydb</groupId>
@@ -200,7 +200,7 @@
         <dependency>
             <groupId>com.google.cloud.sql</groupId>
             <artifactId>postgres-socket-factory</artifactId>
-            <version>1.31.0</version>
+            <version>1.31.1</version>
         </dependency>
 
         <dependency>
