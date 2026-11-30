@@ -7,6 +7,7 @@ import no.nav.arbeidsgiver.notifikasjon.infrastruktur.BigQueryClientImpl
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Health
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Subsystem
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.configureRouting
+import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.naisApplicationEnvironment
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.registerShutdownListener
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.HendelsesstrømKafkaImpl
 
@@ -28,7 +29,7 @@ object KafkaBQ {
     )
 
     fun main(httpPort: Int = 8080) {
-        embeddedServer(CIO, configure = {
+        embeddedServer(CIO, environment = naisApplicationEnvironment(), configure = {
             connector {
                 port = httpPort
             }
