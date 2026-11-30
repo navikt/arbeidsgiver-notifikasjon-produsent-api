@@ -8,6 +8,7 @@ import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Database.Companion.openDat
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.HttpAuthProviders
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.extractProdusentContext
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.graphqlSetup
+import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.naisApplicationEnvironment
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.registerShutdownListener
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.HendelsesstrømKafkaImpl
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.NOTIFIKASJON_TOPIC
@@ -24,7 +25,7 @@ object Produsent {
         produsentRegister: ProdusentRegister = PRODUSENT_REGISTER,
     ) {
 
-        embeddedServer(CIO, configure = {
+        embeddedServer(CIO, environment = naisApplicationEnvironment(), configure = {
             connector {
                 port = httpPort
             }

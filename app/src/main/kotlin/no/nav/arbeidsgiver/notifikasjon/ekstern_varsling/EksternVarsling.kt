@@ -11,6 +11,7 @@ import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Database
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Database.Companion.openDatabaseAndSetReady
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.basedOnEnv
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.configureRouting
+import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.naisApplicationEnvironment
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.registerShutdownListener
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.HendelsesstrømKafkaImpl
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.NOTIFIKASJON_TOPIC
@@ -21,7 +22,7 @@ object EksternVarsling {
     val databaseConfig = Database.config("ekstern_varsling_model")
 
     fun main(httpPort: Int = 8080) {
-        embeddedServer(CIO, configure = {
+        embeddedServer(CIO, environment = naisApplicationEnvironment(), configure = {
             connector {
                 port = httpPort
             }

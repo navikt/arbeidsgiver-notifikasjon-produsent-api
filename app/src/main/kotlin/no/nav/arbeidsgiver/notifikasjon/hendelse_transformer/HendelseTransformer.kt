@@ -10,6 +10,7 @@ import no.nav.arbeidsgiver.notifikasjon.hendelse.HendelseModel
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Health
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Subsystem
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.configureRouting
+import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.naisApplicationEnvironment
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.registerShutdownListener
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.json.mapAt
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.JsonNodeKafkaConsumer
@@ -22,7 +23,7 @@ object HendelseTransformer {
     private val producer by lazy { lagKafkaHendelseProdusent(topic = NOTIFIKASJON_TOPIC) }
 
     fun main(httpPort: Int = 8080) {
-        embeddedServer(CIO, configure = {
+        embeddedServer(CIO, environment = naisApplicationEnvironment(), configure = {
             connector {
                 port = httpPort
             }

@@ -6,6 +6,7 @@ import kotlinx.coroutines.launch
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Database
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.Database.Companion.openDatabaseAndSetReady
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.configureRouting
+import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.naisApplicationEnvironment
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.http.registerShutdownListener
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.HendelsesstrømKafkaImpl
 import no.nav.arbeidsgiver.notifikasjon.infrastruktur.kafka.NOTIFIKASJON_TOPIC
@@ -17,7 +18,7 @@ object SkedulertUtgått {
     val databaseConfig = Database.config("skedulert_utgatt_model")
 
     fun main(httpPort: Int = 8080) {
-        embeddedServer(CIO, configure = {
+        embeddedServer(CIO, environment = naisApplicationEnvironment(), configure = {
             connector {
                 port = httpPort
             }
