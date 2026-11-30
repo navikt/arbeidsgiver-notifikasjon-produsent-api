@@ -177,7 +177,7 @@ importers:
         version: 1.1.2(@apollo/server@5.5.2(graphql@16.15.0)(supports-color@5.5.0))(express@4.22.3(supports-color@5.5.0))
       '@graphql-tools/mock':
         specifier: ^10.1.4
-        version: 10.1.4(graphql@16.15.0)
+        version: 10.1.5(graphql@16.15.0)
       casual:
         specifier: ^1.6.2
         version: 1.6.2
@@ -297,8 +297,8 @@ packages:
   '@dabh/diagnostics@2.0.9':
     resolution: {integrity: sha512-R6siwR65Hm+3yfgP7o8DKhNvputQAwfoz9zTc3kyDudnomj2/BcLmD+uGQQPICjuFUp8ounPBU+jmKsocwVVAg==}
 
-  '@graphql-tools/merge@10.0.9':
-    resolution: {integrity: sha512-YPOZew7ksza0JneKhaHc4RxrLpIi9jFI2qPpWCSBvUZiFPjSycGs6Vpv4sbqzC7axcom/0q85wrg2v0OG5dlFQ==}
+  '@graphql-tools/merge@10.0.10':
+    resolution: {integrity: sha512-xtdL8VCbZGbnn2WsYFitkWi1xrnbVpCysovjaUCnZhR3j8pCiQ1KCMdDn8z9lOk+dzCJZpPlAvHr2kICvJ661Q==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -309,8 +309,8 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/mock@10.1.4':
-    resolution: {integrity: sha512-K2m4W2lh5N634McBezEMCmepTM8l9nkbTToohD/lQVc961eW105ZuZpUWBY8DAqvsz1UMMUviAmIwNDOTukcMQ==}
+  '@graphql-tools/mock@10.1.5':
+    resolution: {integrity: sha512-VdUyeiP1HAzWva1t+qsXC4hKKQUTdaHBeNxax1S6VxGLTS60PfFQemLQisGLrPRQw8R6kGv5TdMpPIm2ibUxHQ==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -321,8 +321,8 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/schema@11.0.9':
-    resolution: {integrity: sha512-Wxf6nqR038sL/a/AYTCeqPYypbxHG6DgvRpcD5xoLCUwXwaMhv+I5EyWs7SJ/wxdvNNMJFmiCPraidowAZXw0g==}
+  '@graphql-tools/schema@11.0.10':
+    resolution: {integrity: sha512-6jzkaird7rhFR9KDjUXFtGOuAGfOfcFdINCSp5X5AnodImEnC3CYj0+YauYBGmo6jW93lCuIxCKy8jDqzH/drg==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -333,8 +333,8 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/utils@13.2.2':
-    resolution: {integrity: sha512-2KAzOQvG5bggH9A02xPGG9/40k+hpIfikR0TLa9r7okjUPqYv+B9FYpEXJBqxlRtrMStMbel0KczLPyNiu7vtg==}
+  '@graphql-tools/utils@13.2.3':
+    resolution: {integrity: sha512-QVM62avswur/KjQufsP2XMHw0JxIP60HK0vYOt9XMNzmhyO+QCwuutolivh5LE847blodInrfpIiwkVE4/tigw==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -1022,9 +1022,9 @@ snapshots:
       enabled: 2.0.0
       kuler: 2.0.0
 
-  '@graphql-tools/merge@10.0.9(graphql@16.15.0)':
+  '@graphql-tools/merge@10.0.10(graphql@16.15.0)':
     dependencies:
-      '@graphql-tools/utils': 13.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.9.1
 
@@ -1034,10 +1034,10 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-tools/mock@10.1.4(graphql@16.15.0)':
+  '@graphql-tools/mock@10.1.5(graphql@16.15.0)':
     dependencies:
-      '@graphql-tools/schema': 11.0.9(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.2(graphql@16.15.0)
+      '@graphql-tools/schema': 11.0.10(graphql@16.15.0)
+      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
       '@whatwg-node/promise-helpers': 2.0.2
       fast-json-stable-stringify: 2.1.0
       graphql: 16.15.0
@@ -1050,10 +1050,10 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-tools/schema@11.0.9(graphql@16.15.0)':
+  '@graphql-tools/schema@11.0.10(graphql@16.15.0)':
     dependencies:
-      '@graphql-tools/merge': 10.0.9(graphql@16.15.0)
-      '@graphql-tools/utils': 13.2.2(graphql@16.15.0)
+      '@graphql-tools/merge': 10.0.10(graphql@16.15.0)
+      '@graphql-tools/utils': 13.2.3(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.9.1
 
@@ -1065,7 +1065,7 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.9.1
 
-  '@graphql-tools/utils@13.2.2(graphql@16.15.0)':
+  '@graphql-tools/utils@13.2.3(graphql@16.15.0)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
       '@whatwg-node/promise-helpers': 2.0.2
