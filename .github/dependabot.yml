@@ -3,9 +3,12 @@ version: 2
 updates:
   # pnpm-prosjekter (test-produsent inkl. server, docs, fake-produsent-api/server).
   # Kun oppdateringer innenfor rangene i package.json.
+  # Workspace-medlemmer må listes selv om de deler lockfil med roten: security-
+  # oppdateringer knyttes til mappen med package.json, og uten treff blir de ikke gruppert.
   - package-ecosystem: npm
     directories:
       - "/test-produsent"
+      - "/test-produsent/server"
       - "/docs"
       - "/fake-produsent-api/server"
     schedule:
