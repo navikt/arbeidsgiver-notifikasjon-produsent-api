@@ -168,6 +168,10 @@ overrides:
   lodash@<=4.17.23: '>=4.18.0'
   vite@>=7.0.0 <=7.3.1: '>=7.3.2'
   vite@>=7.1.0 <=7.3.1: '>=7.3.2'
+  '@graphql-tools/utils@<12.0.2': ^12.0.2
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
+  ws@>=8.0.0 <8.23.0: ^8.23.0
 
 importers:
 
@@ -175,7 +179,7 @@ importers:
     dependencies:
       '@apollo/client':
         specifier: ^4.3.3
-        version: 4.3.8(graphql-ws@6.3.0(graphql@16.15.0)(ws@8.22.0))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        version: 4.3.8(graphql-ws@6.3.0(graphql@16.15.0)(ws@8.23.1))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       '@navikt/ds-css':
         specifier: ^8.19.1
         version: 8.23.2
@@ -259,8 +263,8 @@ importers:
         specifier: ^16.14.2
         version: 16.15.0
       http-proxy-middleware:
-        specifier: 3.0.7
-        version: 3.0.7(supports-color@7.2.0)
+        specifier: 3.0.11
+        version: 3.0.11(supports-color@7.2.0)
       winston:
         specifier: 3.11.0
         version: 3.11.0
@@ -811,12 +815,6 @@ packages:
   '@graphql-tools/url-loader@9.1.12':
     resolution: {integrity: sha512-99m+itTf1WJRHBKX4exIXqQnrioSTvK9PhpkMaXfQa9KzQCqKVMUEujilpGE0Y9+8GweiUOrwxSpzoMycb7lyw==}
     engines: {node: '>=20.0.0'}
-    peerDependencies:
-      graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/utils@11.2.2':
-    resolution: {integrity: sha512-Do2A/t6ayqOma8m7PvpYMsCBswL+NB35BQSng4GWSBqafL2/BnfAZy/NSENPwV721Rm2fG0BHETFC0+FJJZmLw==}
-    engines: {node: '>=16.0.0'}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
@@ -1699,8 +1697,8 @@ packages:
     resolution: {integrity: sha512-Pcw1JTvZLSJH83iiGWt6fRcT+BjZlCDRVwYLbUcHzv/CRpB7r0MlSrGbIyQvVSNyGnbt7G4AXuyCiDR3POvZ1A==}
     engines: {node: '>=16.0.0'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   csstype@3.2.3:
@@ -2068,7 +2066,7 @@ packages:
       '@fastify/websocket': ^10 || ^11
       crossws: ~0.3 || ~0.4
       graphql: ^15.10.1 || ^16 || ^17
-      ws: ^8
+      ws: ^8.23.0
     peerDependenciesMeta:
       '@fastify/websocket':
         optional: true
@@ -2125,8 +2123,8 @@ packages:
     resolution: {integrity: sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==}
     engines: {node: '>= 0.8'}
 
-  http-proxy-middleware@3.0.7:
-    resolution: {integrity: sha512-iwbQltVlx8bCrqePUM8C+hllHvdawVhQJaLrj1X7qllkvFQdXFsr16pW/mo9+JDVjN+QO2XUx9jd8SmoFkE5qw==}
+  http-proxy-middleware@3.0.11:
+    resolution: {integrity: sha512-juBSCfRpbRp+Ql4DbukzTx+beBdB8nQvVej1AhvznEIMTjX/O+ReCpyb1AJtob8NCHxD5KDBkLKS2QXl2vo11A==}
     engines: {node: ^14.18.0 || ^16.10.0 || >=18.0.0}
 
   http-proxy@1.18.1:
@@ -2260,12 +2258,12 @@ packages:
   isomorphic-ws@5.0.0:
     resolution: {integrity: sha512-muId7Zzn9ywDsyXgTIafTry2sV3nySZeUDe6YedVd1Hvuuep5AsIlqK+XefWpYTyJG5e503F2xIuT2lcU6rCSw==}
     peerDependencies:
-      ws: '*'
+      ws: ^8.23.0
 
   isows@1.0.7:
     resolution: {integrity: sha512-I1fSfDCZL5P0v33sVqeTDSpcstAg/N+wF5HS033mogOVIp4B+oHC7oOCsA3axAbBSGTJ8QubbNmnIRN/h8U7hg==}
     peerDependencies:
-      ws: '*'
+      ws: ^8.23.0
 
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
@@ -2508,10 +2506,6 @@ packages:
   mimic-function@5.0.1:
     resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
     engines: {node: '>=18'}
-
-  minimatch@10.2.6:
-    resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
-    engines: {node: 18 || 20 || >=22}
 
   minimatch@11.0.9:
     resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
@@ -3150,8 +3144,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3205,7 +3199,7 @@ snapshots:
     dependencies:
       graphql: 16.15.0
 
-  '@apollo/client@4.3.8(graphql-ws@6.3.0(graphql@16.15.0)(ws@8.22.0))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@apollo/client@4.3.8(graphql-ws@6.3.0(graphql@16.15.0)(ws@8.23.1))(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
       '@wry/caches': 1.0.1
@@ -3217,7 +3211,7 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.8.1
     optionalDependencies:
-      graphql-ws: 6.3.0(graphql@16.15.0)(ws@8.22.0)
+      graphql-ws: 6.3.0(graphql@16.15.0)(ws@8.23.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -3258,7 +3252,7 @@ snapshots:
       '@apollo/utils.withrequired': 3.0.0
       '@graphql-tools/merge': 9.2.4(graphql@16.15.0)
       '@graphql-tools/schema': 10.1.1(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       async-retry: 1.3.3
       body-parser: 2.4.0(supports-color@7.2.0)
       content-type: 1.0.5
@@ -3568,7 +3562,7 @@ snapshots:
       '@graphql-tools/load': 8.1.19(graphql@16.15.0)
       '@graphql-tools/merge': 9.2.6(graphql@16.15.0)
       '@graphql-tools/url-loader': 9.1.12(@types/node@26.6.5)(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       '@inquirer/prompts': 7.10.1(@types/node@26.6.5)
       '@whatwg-node/fetch': 0.10.13
       chalk: 4.1.2
@@ -3612,7 +3606,7 @@ snapshots:
       '@graphql-codegen/typescript-operations': 5.1.0(graphql@16.15.0)
       '@graphql-codegen/visitor-plugin-common': 6.3.0(graphql@16.15.0)
       '@graphql-tools/documents': 1.0.2(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.8.1
@@ -3621,7 +3615,7 @@ snapshots:
     dependencies:
       '@graphql-codegen/plugin-helpers': 6.3.0(graphql@16.15.0)
       '@graphql-tools/schema': 10.1.3(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.8.1
 
@@ -3629,14 +3623,14 @@ snapshots:
     dependencies:
       '@graphql-codegen/plugin-helpers': 6.3.0(graphql@16.15.0)
       '@graphql-codegen/visitor-plugin-common': 6.3.0(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       auto-bind: 4.0.0
       graphql: 16.15.0
       tslib: 2.8.1
 
   '@graphql-codegen/plugin-helpers@6.3.0(graphql@16.15.0)':
     dependencies:
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       change-case-all: 1.0.15
       common-tags: 1.8.2
       graphql: 16.15.0
@@ -3646,7 +3640,7 @@ snapshots:
   '@graphql-codegen/schema-ast@5.0.2(graphql@16.15.0)':
     dependencies:
       '@graphql-codegen/plugin-helpers': 6.3.0(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       graphql: 16.15.0
       tslib: 2.8.1
 
@@ -3709,7 +3703,7 @@ snapshots:
       '@graphql-codegen/plugin-helpers': 6.3.0(graphql@16.15.0)
       '@graphql-tools/optimize': 2.0.1(graphql@16.15.0)
       '@graphql-tools/relay-operation-optimizer': 7.1.12(graphql@16.15.0)
-      '@graphql-tools/utils': 11.2.2(graphql@16.15.0)
+      '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       auto-bind: 4.0.0
       change-case-all: 1.0.15
       dependency-graph: 1.0.0
@@ -3776,10 +3770,10 @@ snapshots:
       '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       '@whatwg-node/disposablestack': 0.0.6
       graphql: 16.15.0
-      graphql-ws: 6.3.0(graphql@16.15.0)(ws@8.22.0)
-      isows: 1.0.7(ws@8.22.0)
+      graphql-ws: 6.3.0(graphql@16.15.0)(ws@8.23.1)
+      isows: 1.0.7(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -3806,9 +3800,9 @@ snapshots:
       '@graphql-tools/utils': 12.0.3(graphql@16.15.0)
       '@types/ws': 8.18.2
       graphql: 16.15.0
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -3964,10 +3958,10 @@ snapshots:
       '@whatwg-node/fetch': 0.12.1
       '@whatwg-node/promise-helpers': 2.0.0
       graphql: 16.15.0
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       sync-fetch: 0.7.1
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@types/node'
@@ -3975,18 +3969,10 @@ snapshots:
       - crossws
       - utf-8-validate
 
-  '@graphql-tools/utils@11.2.2(graphql@16.15.0)':
-    dependencies:
-      '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
-      '@whatwg-node/promise-helpers': 1.3.2
-      cross-inspect: 1.0.1
-      graphql: 16.15.0
-      tslib: 2.8.1
-
   '@graphql-tools/utils@12.0.3(graphql@16.15.0)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
-      '@whatwg-node/promise-helpers': 2.0.0
+      '@whatwg-node/promise-helpers': 2.0.2
       cross-inspect: 1.0.1
       graphql: 16.15.0
       tslib: 2.8.1
@@ -4830,7 +4816,7 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -4971,7 +4957,7 @@ snapshots:
       '@types/estree': 1.0.9
       ajv: 6.15.0
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@7.2.0)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
@@ -5213,7 +5199,7 @@ snapshots:
       cosmiconfig: 8.3.6(typescript@5.9.3)
       graphql: 16.15.0
       jiti: 2.7.0
-      minimatch: 10.2.6
+      minimatch: 11.0.9
       string-env-interpolation: 1.0.1
       tslib: 2.8.1
     transitivePeerDependencies:
@@ -5229,11 +5215,11 @@ snapshots:
       graphql: 16.15.0
       tslib: 2.8.1
 
-  graphql-ws@6.3.0(graphql@16.15.0)(ws@8.22.0):
+  graphql-ws@6.3.0(graphql@16.15.0)(ws@8.23.1):
     dependencies:
       graphql: 16.15.0
     optionalDependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
   graphql@16.15.0: {}
 
@@ -5288,7 +5274,7 @@ snapshots:
       statuses: 2.0.2
       toidentifier: 1.0.1
 
-  http-proxy-middleware@3.0.7(supports-color@7.2.0):
+  http-proxy-middleware@3.0.11(supports-color@7.2.0):
     dependencies:
       '@types/http-proxy': 1.17.17
       debug: 4.4.3(supports-color@7.2.0)
@@ -5404,13 +5390,13 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.22.0):
+  isomorphic-ws@5.0.0(ws@8.23.1):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
-  isows@1.0.7(ws@8.22.0):
+  isows@1.0.7(ws@8.23.1):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
   jiti@2.7.0: {}
 
@@ -5603,10 +5589,6 @@ snapshots:
   mime@1.6.0: {}
 
   mimic-function@5.0.1: {}
-
-  minimatch@10.2.6:
-    dependencies:
-      brace-expansion: 5.0.12
 
   minimatch@11.0.9:
     dependencies:
@@ -6246,7 +6228,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.22.0: {}
+  ws@8.23.1: {}
 
   y18n@5.0.8: {}
 
