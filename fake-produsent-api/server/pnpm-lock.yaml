@@ -171,10 +171,10 @@ importers:
     dependencies:
       '@apollo/server':
         specifier: ^5.5.2
-        version: 5.5.2(graphql@16.15.0)(supports-color@5.5.0)
+        version: 5.5.4(graphql@16.15.0)(supports-color@5.5.0)
       '@as-integrations/express4':
         specifier: ^1.1.2
-        version: 1.1.2(@apollo/server@5.5.2(graphql@16.15.0)(supports-color@5.5.0))(express@4.22.3(supports-color@5.5.0))
+        version: 1.1.2(@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0))(express@4.22.3(supports-color@5.5.0))
       '@graphql-tools/mock':
         specifier: ^10.1.4
         version: 10.1.5(graphql@16.15.0)
@@ -210,8 +210,8 @@ packages:
     peerDependencies:
       graphql: 14.x || 15.x || 16.x || 17.x
 
-  '@apollo/server@5.5.2':
-    resolution: {integrity: sha512-VTEEQdI2T6L5h9DFe/Bh75EBnGabqdFvYYbLjGwJ2G2kKik5gWINBpkK6vLfEwBaSgL2mBjd1o9GDBn+xde/AQ==}
+  '@apollo/server@5.5.4':
+    resolution: {integrity: sha512-TeFZc4+uxcHA4h+xEl1TSJkY8VzJx9LARy3awoF1cjmNcUdfT6mCwssJ89uVbmulFdtnTxbCOz3L361P0ENaAQ==}
     engines: {node: '>=20'}
     peerDependencies:
       graphql: ^16.11.0
@@ -926,7 +926,7 @@ snapshots:
       '@apollo/utils.logger': 3.0.0
       graphql: 16.15.0
 
-  '@apollo/server@5.5.2(graphql@16.15.0)(supports-color@5.5.0)':
+  '@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0)':
     dependencies:
       '@apollo/cache-control-types': 1.1.0(graphql@16.15.0)
       '@apollo/server-gateway-interface': 2.2.0(graphql@16.15.0)
@@ -1007,9 +1007,9 @@ snapshots:
 
   '@apollo/utils.withrequired@3.0.0': {}
 
-  '@as-integrations/express4@1.1.2(@apollo/server@5.5.2(graphql@16.15.0)(supports-color@5.5.0))(express@4.22.3(supports-color@5.5.0))':
+  '@as-integrations/express4@1.1.2(@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0))(express@4.22.3(supports-color@5.5.0))':
     dependencies:
-      '@apollo/server': 5.5.2(graphql@16.15.0)(supports-color@5.5.0)
+      '@apollo/server': 5.5.4(graphql@16.15.0)(supports-color@5.5.0)
       express: 4.22.3(supports-color@5.5.0)
 
   '@colors/colors@1.6.0': {}
