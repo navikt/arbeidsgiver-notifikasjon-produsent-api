@@ -17,6 +17,8 @@ jobs:
       contents: "read"
       id-token: "write"
     runs-on: ubuntu-latest
+    outputs:
+      image: ${{ steps.gar-push.outputs.image }}
     services:
       postgres:
         image: postgres:17.4
@@ -108,14 +110,9 @@ jobs:
         with:
           fetch-depth: 5
 
-      - uses: nais/login@40b72a35a18ddf2ad74b632461139ab838cc2a2f # v0
-        id: login
-        with:
-          team: fager
-
       - uses: nais/deploy/actions/deploy@427e29c94d911626a023a76f402f6dcae1f840b7 # v3
         name: "${{ matrix.cluster }}: deploy ${{ matrix.app }}"
         env:
-          VAR: image=${{ steps.login.outputs.registry }}/arbeidsgiver-notifikasjon-produsent-api:${{ github.sha }}
+          VAR: image=${{ needs.build.outputs.image }}
           CLUSTER: ${{ matrix.cluster }}
           RESOURCE: app/nais/${{ matrix.cluster }}-${{ matrix.app }}.yaml
