@@ -12,9 +12,9 @@ spec:
   resources:
     requests:
       cpu: 200m
-      memory: 704Mi
-    limits:
       memory: 1024Mi
+    limits:
+      memory: 1536Mi
   ingresses:
     - https://ag-notifikasjon-produsent-api.intern.nav.no/
   liveness:
