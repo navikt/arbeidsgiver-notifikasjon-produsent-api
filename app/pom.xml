@@ -11,7 +11,7 @@
     <properties>
         <kotlin.version>2.4.21</kotlin.version>
         <kotlin.coroutines.version>1.11.0</kotlin.coroutines.version>
-        <ktor.version>3.6.2</ktor.version>
+        <ktor.version>3.6.3</ktor.version>
         <jvm.version>21</jvm.version>
         <kotlin.compiler.jvmTarget>${jvm.version}</kotlin.compiler.jvmTarget>
         <kotlin.compiler.languageVersion>2.2</kotlin.compiler.languageVersion>
@@ -48,7 +48,7 @@
         <dependency>
             <groupId>com.fasterxml.jackson.datatype</groupId>
             <artifactId>jackson-datatype-jsr310</artifactId>
-            <version>2.23.0</version>
+            <version>2.23.1</version>
         </dependency>
         <dependency>
             <groupId>io.ktor</groupId>
@@ -132,7 +132,7 @@
         <dependency>
             <groupId>io.micrometer</groupId>
             <artifactId>micrometer-registry-prometheus</artifactId>
-            <version>1.18.0</version>
+            <version>1.18.1</version>
         </dependency>
         <dependency>
             <groupId>com.symbaloo</groupId>
@@ -154,7 +154,7 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.6.8</version>
+            <version>1.6.10</version>
         </dependency>
 
         <!-- kafka -->
@@ -168,7 +168,7 @@
         <dependency>
             <groupId>com.google.cloud</groupId>
             <artifactId>google-cloud-bigquery</artifactId>
-            <version>2.78.0</version>
+            <version>2.80.0</version>
         </dependency>
 
         <!-- db -->
@@ -200,7 +200,7 @@
         <dependency>
             <groupId>com.google.cloud.sql</groupId>
             <artifactId>postgres-socket-factory</artifactId>
-            <version>1.31.2</version>
+            <version>1.31.3</version>
         </dependency>
 
         <dependency>
