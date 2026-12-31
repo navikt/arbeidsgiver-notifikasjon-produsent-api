@@ -20,7 +20,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 class EksternVarslingStatusEksportServiceTest {
-    val kafka = MockProducer(true, StringSerializer(), VarslingStatusDtoSerializer())
+    val kafka = MockProducer(true, null,StringSerializer(), VarslingStatusDtoSerializer())
     private val hendelseMetadata = HendelseModel.HendelseMetadata(Instant.parse("2020-01-01T01:01:01.00Z"))
 
 
